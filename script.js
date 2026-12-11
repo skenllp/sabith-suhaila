@@ -297,7 +297,7 @@ function showRsvpSuccess() {
 // 📱 Set the WhatsApp number that should receive wishes (international format, digits only,
 // no + or spaces). Example: India +91 98765 43210  →  '919876543210'
 // While this is empty, wishes are NOT sent anywhere and guests see a friendly notice instead.
-const WHATSAPP_NUMBER = '';
+const WHATSAPP_NUMBER = '919048188972';
 
 const wishForm     = document.getElementById('wishForm');
 const wishSuccess  = document.getElementById('wishSuccess');
