@@ -1114,21 +1114,21 @@ textarea:focus-visible {
 
 
 /* ==========================================================================
-   LONGER NAMES — keep "Sabith Sa'di" / "Suhaila Hadiya" on one line, no overflow
+   LONGER NAMES — keep "Muhammed Sabith Sa'adi" / "Fathima Suhaila Hadiya" on one line, no overflow
    ========================================================================== */
 .splash-name {
-  font-size: clamp(2rem, 10vw, 3rem);
+  font-size: clamp(1.3rem, 6vw, 2.6rem);
   white-space: nowrap;
   max-width: 100%;
 }
 
 .name-text {
-  font-size: clamp(2.4rem, 12vw, 6.4rem);
+  font-size: clamp(1.5rem, 6.6vw, 4.6rem);
   white-space: nowrap;
 }
 
 .thankyou-names {
-  font-size: clamp(1.9rem, 8.5vw, 4.4rem);
+  font-size: clamp(1.4rem, 5.5vw, 3.4rem);
 }
 
 /* Wishing box notice (shown while WHATSAPP_NUMBER is not configured) */

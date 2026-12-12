@@ -339,7 +339,7 @@ if (wishForm) {
     if (wishNote) wishNote.hidden = true;
 
     // Build WhatsApp deep-link with pre-filled message
-    const text = `*Nikah Wish for Sabith Sa'di & Suhaila Hadiya*\n\n*From:* ${name}\n\n*Message:* ${msg}`;
+    const text = `*Nikah Wish for Muhammed Sabith Sa'adi & Fathima Suhaila Hadiya*\n\n*From:* ${name}\n\n*Message:* ${msg}`;
     const url  = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 
     window.location.href = url;
